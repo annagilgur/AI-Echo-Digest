@@ -2,7 +2,7 @@ Echo-AI Email Agent
 
 This GitHub repository contains a weekly email agent that automatically scrapes PubMed and arXiv for new echocardiography + AI research papers, summarizes the abstracts using GPT-4o, and sends a digest email every Monday.
 
-✨ Features
+Features
 
 Queries PubMed and arXiv for articles on "echocardiography" and "AI"
 
@@ -16,7 +16,7 @@ Avoids resending the same articles using a master CSV
 
 GitHub Actions automation (runs every Monday at 16:00 UTC)
 
-📊 Architecture Diagram
+Architecture Diagram
 
 graph TD
     A[GitHub Action Triggers Weekly] --> B[Run agent/main.py]
@@ -28,7 +28,7 @@ graph TD
     G --> H[Send via SendGrid]
     H --> I[Recipient: anna@icardio.ai]
 
-📝 Setup Instructions
+Setup Instructions
 
 1. Clone the repo
 
@@ -67,12 +67,12 @@ RECIPIENTS
 ├── .github/workflows/agent.yml
 └── requirements.txt
 
-📷 Sample Email
+Sample Email
 
 ![Screenshot 2025-07-05 153907](https://github.com/user-attachments/assets/a03ca75f-ea06-44e4-a640-732db7411237)
 
 
-🚀 License
+License
 
 MIT License
 
