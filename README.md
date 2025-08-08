@@ -69,7 +69,7 @@ RECIPIENTS
 
 Sample Email
 
-![Screenshot 2025-07-05 153907](https://github.com/user-attachments/assets/a03ca75f-ea06-44e4-a640-732db7411237)
+<img width="680" height="611" alt="Screenshot 2025-08-07 at 6 26 16 PM" src="https://github.com/user-attachments/assets/0553b246-175f-4f71-8573-d47179f2c246" />
 
 
 License
